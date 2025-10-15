@@ -1,0 +1,90 @@
+/* for additional stylings we use style.css of another file(style.css) */
+
+/* space means combinator selectors (bi means icon class-name of social media icons & )*/
+.footer-icons .bi{
+    transition: all 2s linear;
+}
+/* when ever we mouse hover on social media icons color wil be changed */
+.footer-icons .bi:hover{
+
+    color:red;
+}
+
+.brand-info{
+    border-bottom: 4px dotted gray;
+}
+
+
+
+
+
+
+
+.copywrights{
+
+    border-top: 4px dotted gray ;
+}
+
+
+/* for controlling corousel image size (carousel styles) */
+/* descendent selectors */
+
+.carousel-inner .carousel-img{
+
+    width:100%;
+    height: 750px;
+    overflow: hidden;
+}
+
+/* award-card-chefs-section */
+
+.award-card{
+    transition: all 3s linear;
+}   
+
+.award-card:hover{
+    transform: translateX(20px);
+}
+
+
+/* image hover */
+.image-container{
+    overflow: hidden;
+    /* if we not written overflow:hidden, image will come outside of the div */
+}
+
+.image-container img{
+    transition: transform 0.5s ease-in;
+    /* ease-in : starting slow, ending fast,
+    we are applying only for transform, not for all */
+}
+
+.image-container:hover img{
+    transform:scale(1.2);
+    
+}
+
+
+
+/* about us styles */
+.aboutus-line{
+/* we want in same line but width should be applied so we go for inline-block, (for block level width cant be applied) */
+display: inline-block;
+width: 30px;
+height: 5px;
+background-color: gold;
+color: yellow;
+
+
+}
+
+
+.subscribe{
+
+    background-image: url("./assets/f2.jpg");
+    object-fit: cover;
+    background-color: aqua;
+    background-blend-mode: multiply;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
